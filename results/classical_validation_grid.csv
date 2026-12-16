@@ -1,0 +1,9 @@
+descriptor,classifier,val_top1
+colour,svm,0.042
+colour,random_forest,0.098
+lbp,svm,0.061
+lbp,random_forest,0.0388
+hog,svm,0.0188
+hog,random_forest,0.0168
+bow,svm,0.0376
+bow,random_forest,0.0252

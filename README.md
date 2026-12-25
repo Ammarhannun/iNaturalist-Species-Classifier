@@ -1,5 +1,7 @@
 # iNaturalist species classifier
 
+[Project walkthrough and demo video](https://ammarhannun.github.io/projects/inaturalist.html#demo) · [Portfolio](https://ammarhannun.github.io/)
+
 Telling **500 plant, animal and fungus species** apart from a single photo, with only
 **40 training photos per species**, on a seeded subset of iNaturalist 2021.
 
